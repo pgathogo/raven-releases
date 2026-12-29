@@ -5,14 +5,14 @@
                      "id":  "pixelplan",
                      "name":  "PixelPlan",
                      "executable":  "pixelplan.exe",
-                     "version":  "1.2.2",
-                     "minVersion":  "1.2.2",
-                     "releasedAt":  "2026-12-29T09:53:38Z",
-                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/pixelplan-v1.2.2/pixelplan.exe",
-                     "installerUrl":  "https://github.com/pgathogo/raven-releases/releases/download/pixelplan-v1.2.2/pixelplan-setup-1.2.2.exe",
+                     "version":  "1.2.3",
+                     "minVersion":  "1.2.3",
+                     "releasedAt":  "2026-12-29T10:26:10Z",
+                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/pixelplan-v1.2.3/pixelplan.exe",
+                     "installerUrl":  "https://github.com/pgathogo/raven-releases/releases/download/pixelplan-v1.2.3/pixelplan-setup-1.2.3.exe",
                      "size":  4719104,
-                     "sha256":  "9bb139dbbace8c9950e2736715ee3fa1c064ce91fd734d2709dc14a637e1d978",
-                     "notes":  "Check TLS when fetching for updates"
+                     "sha256":  "7aab568b3c17265f1a541630e1dd8260b32fddb02bd931c7b47506bd2c0ffabd",
+                     "notes":  "Minor update"
                  }
              ]
 }

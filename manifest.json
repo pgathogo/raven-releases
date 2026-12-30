@@ -25,6 +25,18 @@
                      "size":  3093504,
                      "sha256":  "8f329bfd986b892590a52965796f6a27f8fdb988b5850af9292340152ee3227a",
                      "notes":  "First release"
+                 },
+                 {
+                     "id":  "audioexplorer",
+                     "name":  "Audio Explorer",
+                     "executable":  "AudioExplorer.exe",
+                     "version":  "1.0.0",
+                     "releasedAt":  "2026-12-30T09:54:22Z",
+                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/audioexplorer-v1.0.0/AudioExplorer.exe",
+                     "installerUrl":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.0/raven-setup-1.0.0.exe",
+                     "size":  2022912,
+                     "sha256":  "eba47b06e7b3f341561db9a8b37b7875a7021a5b6f2071070a8724f84fb7412d",
+                     "notes":  "First release"
                  }
              ]
 }

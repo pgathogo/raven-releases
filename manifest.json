@@ -13,6 +13,18 @@
                      "size":  4719104,
                      "sha256":  "7aab568b3c17265f1a541630e1dd8260b32fddb02bd931c7b47506bd2c0ffabd",
                      "notes":  "Minor update"
+                 },
+                 {
+                     "id":  "traffik",
+                     "name":  "Traffik",
+                     "executable":  "traffik.exe",
+                     "version":  "1.0.0",
+                     "releasedAt":  "2026-12-30T09:53:17Z",
+                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.0/traffik.exe",
+                     "installerUrl":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.0/raven-setup-1.0.0.exe",
+                     "size":  3093504,
+                     "sha256":  "8f329bfd986b892590a52965796f6a27f8fdb988b5850af9292340152ee3227a",
+                     "notes":  "First release"
                  }
              ]
 }

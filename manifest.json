@@ -18,13 +18,13 @@
                      "id":  "traffik",
                      "name":  "Traffik",
                      "executable":  "traffik.exe",
-                     "version":  "1.0.0",
-                     "releasedAt":  "2026-12-30T09:53:17Z",
-                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.0/traffik.exe",
+                     "version":  "1.0.1",
+                     "releasedAt":  "2026-12-30T10:22:06Z",
+                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.1/traffik.exe",
                      "installerUrl":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.0/raven-setup-1.0.0.exe",
                      "size":  3093504,
-                     "sha256":  "8f329bfd986b892590a52965796f6a27f8fdb988b5850af9292340152ee3227a",
-                     "notes":  "First release"
+                     "sha256":  "34dcccf89d86eba83a9be201a3edeffe7f593ed2482477deeef3a6d91a235831",
+                     "notes":  "Generic title for the login form"
                  },
                  {
                      "id":  "audioexplorer",

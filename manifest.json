@@ -49,6 +49,18 @@
                      "size":  1423872,
                      "sha256":  "27ab0ca91aa28266c3bf6ea1cbb30950fe5fa1ba88fbea59268a92458092b6f6",
                      "notes":  "First release"
+                 },
+                 {
+                     "id":  "oats",
+                     "name":  "OATS",
+                     "executable":  "OATS.exe",
+                     "version":  "1.0.0",
+                     "releasedAt":  "2026-12-30T09:55:08Z",
+                     "url":  "https://github.com/pgathogo/raven-releases/releases/download/oats-v1.0.0/OATS.exe",
+                     "installerUrl":  "https://github.com/pgathogo/raven-releases/releases/download/traffik-v1.0.0/raven-setup-1.0.0.exe",
+                     "size":  1787392,
+                     "sha256":  "4718469748c3f794fef98b035b7146ba578aa6a8778750e0a7aab7457e914215",
+                     "notes":  "First release"
                  }
              ]
 }
